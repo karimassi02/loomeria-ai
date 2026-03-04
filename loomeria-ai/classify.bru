@@ -1,0 +1,20 @@
+meta {
+  name: classify
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8000/classify
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  file: @file(C:\Users\karim\OneDrive\Documents\Ynov\M2\Loomeria\LoomAI\test_vetement_5.jpg)
+}
+
+settings {
+  encodeUrl: false
+  timeout: 0
+}
