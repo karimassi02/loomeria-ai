@@ -1,0 +1,29 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Modèles (trop lourds pour git)
+*.pth
+*.pkl
+backend/models/description_generator/
+
+# Entraînement
+dossier_training/description_generator/checkpoint-*/
+dossier_training/description_generator/runs/
+
+# Environnement
+.env
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
