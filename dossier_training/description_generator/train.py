@@ -42,6 +42,15 @@ def load_training_data():
                 f"<|endoftext|>"
             )
             texts.append(text)
+        for title in entry.get("titles", []):
+            text = (
+                f"<|startoftext|>"
+                f"[Titre] [Catégorie: {category}] "
+                f"[Sous-catégorie: {subcategory}] "
+                f"{title}"
+                f"<|endoftext|>"
+            )
+            texts.append(text)
 
     return texts
 
@@ -152,12 +161,20 @@ def main():
     print(f"Modèle sauvegardé dans : {MODEL_OUTPUT_DIR}")
     print("=" * 60)
 
-    print("\nTest de génération...")
+    print("\nTest de génération de descriptions...")
     test_prompts = [
         "<|startoftext|>[Catégorie: Vêtements] [Sous-catégorie: Robes]",
         "<|startoftext|>[Catégorie: Chaussures] [Sous-catégorie: Baskets]",
         "<|startoftext|>[Catégorie: Accessoires] [Sous-catégorie: Sacs à main]",
     ]
+
+    print("\nTest de génération de titres...")
+    title_prompts = [
+        "<|startoftext|>[Titre] [Catégorie: Vêtements] [Sous-catégorie: Robes]",
+        "<|startoftext|>[Titre] [Catégorie: Chaussures] [Sous-catégorie: Baskets]",
+        "<|startoftext|>[Titre] [Catégorie: Accessoires] [Sous-catégorie: Sacs à main]",
+    ]
+    test_prompts = test_prompts + title_prompts
 
     model.eval()
     for prompt in test_prompts:

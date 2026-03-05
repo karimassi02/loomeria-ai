@@ -75,6 +75,17 @@ class GenerateDescriptionResponse(BaseModel):
     category: str = Field(..., description="Catégorie utilisée")
     subcategory: str = Field(..., description="Sous-catégorie utilisée")
 
+class GenerateTitleRequest(BaseModel):
+    """Requête de génération de titre"""
+    category: str = Field(..., description="Catégorie du produit")
+    subcategory: str = Field(..., description="Sous-catégorie du produit")
+
+class GenerateTitleResponse(BaseModel):
+    """Réponse de génération de titre"""
+    title: str = Field(..., description="Titre généré")
+    category: str = Field(..., description="Catégorie utilisée")
+    subcategory: str = Field(..., description="Sous-catégorie utilisée")
+
 # Variables globales pour le modèle
 device = None
 model = None
@@ -370,6 +381,54 @@ async def generate_description(request: GenerateDescriptionRequest):
         )
     except Exception as e:
         logger.error(f"❌ Erreur génération: {e}")
+        raise HTTPException(status_code=500, detail=f"Erreur lors de la génération: {str(e)}")
+
+
+@app.post("/generate-title", response_model=GenerateTitleResponse, tags=["Génération"])
+async def generate_title(request: GenerateTitleRequest):
+    """Génère un titre de produit à partir de la catégorie et sous-catégorie."""
+    if desc_model is None or desc_tokenizer is None:
+        raise HTTPException(
+            status_code=503,
+            detail="Le modèle de génération n'est pas disponible"
+        )
+
+    try:
+        logger.info(f"📝 Génération de titre: {request.category} / {request.subcategory}")
+
+        prompt = f"<|startoftext|>[Titre] [Catégorie: {request.category}] [Sous-catégorie: {request.subcategory}]"
+        input_ids = desc_tokenizer.encode(prompt, return_tensors="pt").to(device)
+
+        with torch.no_grad():
+            output = desc_model.generate(
+                input_ids,
+                max_new_tokens=20,
+                temperature=0.8,
+                top_p=0.9,
+                top_k=50,
+                do_sample=True,
+                repetition_penalty=1.2,
+                pad_token_id=desc_tokenizer.pad_token_id,
+                eos_token_id=desc_tokenizer.eos_token_id,
+            )
+
+        generated = desc_tokenizer.decode(output[0], skip_special_tokens=False)
+        generated = generated.replace("<|startoftext|>", "").replace("<|endoftext|>", "").replace("<|pad|>", "")
+
+        prefix = f"[Titre] [Catégorie: {request.category}] [Sous-catégorie: {request.subcategory}]"
+        if prefix in generated:
+            generated = generated[generated.index(prefix) + len(prefix):]
+
+        generated = generated.strip()
+        logger.success(f"✅ Titre généré: {generated}")
+
+        return GenerateTitleResponse(
+            title=generated,
+            category=request.category,
+            subcategory=request.subcategory
+        )
+    except Exception as e:
+        logger.error(f"❌ Erreur génération titre: {e}")
         raise HTTPException(status_code=500, detail=f"Erreur lors de la génération: {str(e)}")
 
 

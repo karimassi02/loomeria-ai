@@ -2,6 +2,18 @@
   {
     "category": "Vêtements",
     "subcategory": "T-shirts & Tops",
+    "titles": [
+      "T-shirt essentiel en coton bio",
+      "Top léger à manches courtes",
+      "T-shirt classique col rond premium",
+      "Haut tendance au design moderne",
+      "T-shirt uni en jersey de qualité",
+      "Top fluide et féminin en tissu soyeux",
+      "T-shirt col V en coton stretch",
+      "Haut casual au style épuré",
+      "T-shirt oversize en coton épais",
+      "Top crop en maille côtelée"
+    ],
     "descriptions": [
       "T-shirt en coton bio au toucher doux, idéal pour un look décontracté au quotidien. Coupe ajustée et finitions soignées.",
       "Top élégant à manches courtes, parfait pour les journées ensoleillées. Tissu respirant et léger pour un confort optimal.",
@@ -18,6 +30,18 @@
   {
     "category": "Vêtements",
     "subcategory": "Chemises & Blouses",
+    "titles": [
+      "Chemise élégante en coton fin",
+      "Blouse légère et fluide",
+      "Chemise slim en popeline",
+      "Blouse en soie mélangée raffinée",
+      "Chemise décontractée en lin naturel",
+      "Blouse romantique en dentelle",
+      "Chemise oversize en coton premium",
+      "Blouse à imprimé floral délicat",
+      "Chemise en flanelle douce à carreaux",
+      "Blouse col lavallière en crêpe soyeux"
+    ],
     "descriptions": [
       "Chemise en coton au tissage fin, parfaite pour le bureau ou les occasions élégantes. Col classique et boutons nacrés.",
       "Blouse légère et fluide, apportant une touche de féminité à votre tenue. Manches ajustables et coupe ample.",
@@ -34,6 +58,18 @@
   {
     "category": "Vêtements",
     "subcategory": "Pulls & Gilets",
+    "titles": [
+      "Pull en maille douce col rond",
+      "Gilet en laine mérinos à boutons",
+      "Pull col roulé en cachemire mélangé",
+      "Gilet sans manches en tricot côtelé",
+      "Pull oversize en grosse maille",
+      "Cardigan long en maille souple",
+      "Pull jacquard aux motifs géométriques",
+      "Gilet zippé doublé polaire",
+      "Pull marinière en coton rayé",
+      "Cardigan court à boutons dorés"
+    ],
     "descriptions": [
       "Pull en maille douce et chaude, parfait pour les journées fraîches. Coupe confortable et encolure ronde classique.",
       "Gilet en laine mérinos d'une douceur incomparable. Boutons élégants et poches pratiques pour un style raffiné.",
@@ -50,6 +86,18 @@
   {
     "category": "Vêtements",
     "subcategory": "Vestes & Manteaux",
+    "titles": [
+      "Veste en jean classique délavée",
+      "Manteau long en laine mélangée",
+      "Blouson en cuir souple style rock",
+      "Parka imperméable à capuche doublée",
+      "Blazer structuré en tissu texturé",
+      "Doudoune légère et compressible",
+      "Trench-coat classique double boutonnage",
+      "Veste de mi-saison technique",
+      "Manteau caban en drap de laine",
+      "Bomber satiné style aviateur"
+    ],
     "descriptions": [
       "Veste en jean classique au délavage authentique, un incontournable de votre dressing. Coupe ajustée et poches fonctionnelles.",
       "Manteau long en laine mélangée, élégant et protecteur contre le froid. Doublure soyeuse et col tailleur.",
@@ -66,6 +114,18 @@
   {
     "category": "Vêtements",
     "subcategory": "Robes",
+    "titles": [
+      "Robe midi fluide à ceinture",
+      "Robe d'été à imprimé floral",
+      "Robe de soirée en satin élégante",
+      "Robe chemise en coton boutonnée",
+      "Robe pull en maille côtelée",
+      "Robe trapèze au design minimaliste",
+      "Robe longue bohème brodée",
+      "Robe fourreau intemporelle stretch",
+      "Robe portefeuille en jersey souple",
+      "Robe babydoll en voile de coton"
+    ],
     "descriptions": [
       "Robe midi en tissu fluide, élégante et féminine pour toutes les occasions. Coupe évasée et ceinture à nouer.",
       "Robe d'été légère à imprimé floral, parfaite pour les journées ensoleillées. Bretelles fines et dos décolleté.",
@@ -82,6 +142,18 @@
   {
     "category": "Vêtements",
     "subcategory": "Jupes",
+    "titles": [
+      "Jupe midi plissée taille haute",
+      "Jupe en jean classique délavée",
+      "Jupe crayon en tissu stretch",
+      "Jupe longue fluide imprimée",
+      "Jupe patineuse en coton féminine",
+      "Jupe portefeuille en tissu texturé",
+      "Jupe trapèze en velours côtelé",
+      "Mini-jupe en cuir synthétique rock",
+      "Jupe plissée soleil en mousseline",
+      "Jupe droite fendue en crêpe"
+    ],
     "descriptions": [
       "Jupe midi plissée au mouvement gracieux, ajoutant une touche d'élégance à votre tenue. Taille haute et ceinture fine.",
       "Jupe en jean classique au délavage tendance, un basique incontournable. Poches et coutures contrastées.",
@@ -98,6 +170,18 @@
   {
     "category": "Vêtements",
     "subcategory": "Pantalons & Jeans",
+    "titles": [
+      "Jean slim en denim stretch",
+      "Pantalon chino en coton classique",
+      "Jean mom taille haute rétro",
+      "Pantalon large en tissu fluide",
+      "Jean droit classique indigo",
+      "Pantalon de tailleur à pinces",
+      "Jean bootcut au délavage medium",
+      "Pantalon cargo aux poches multiples",
+      "Jean skinny power stretch",
+      "Pantalon palazzo fluide taille haute"
+    ],
     "descriptions": [
       "Jean slim en denim stretch confortable, un essentiel du quotidien. Délavage authentique et coupe ajustée.",
       "Pantalon chino en coton au tombé impeccable, du bureau au week-end. Coupe droite et finitions soignées.",
@@ -114,6 +198,18 @@
   {
     "category": "Vêtements",
     "subcategory": "Shorts",
+    "titles": [
+      "Short en jean délavé estival",
+      "Short chino en coton léger",
+      "Short de plage séchage rapide",
+      "Short taille haute en lin mélangé",
+      "Bermuda en coton stretch confort",
+      "Short fluide en viscose féminin",
+      "Short de sport technique respirant",
+      "Short en velours côtelé rétro",
+      "Short tailleur en crêpe structuré",
+      "Short en jersey molletonné décontracté"
+    ],
     "descriptions": [
       "Short en jean au délavage estival, parfait pour les journées chaudes. Coupe confortable et ourlet effiloché.",
       "Short chino en coton léger, élégant et décontracté. Coupe ajustée et ceinture intégrée.",
@@ -130,6 +226,18 @@
   {
     "category": "Vêtements",
     "subcategory": "Costumes & Tailleurs",
+    "titles": [
+      "Costume deux pièces en laine mélangée",
+      "Tailleur pantalon contemporain",
+      "Costume slim en tissu stretch",
+      "Tailleur jupe en tweed raffiné",
+      "Ensemble blazer et pantalon coordonnés",
+      "Costume croisé au style rétro",
+      "Tailleur en crêpe fluide féminin",
+      "Costume en lin léger et distingué",
+      "Tailleur trois pièces sophistiqué",
+      "Ensemble blazer oversize power dressing"
+    ],
     "descriptions": [
       "Costume deux pièces en laine mélangée, élégant et structuré. Veste à deux boutons et pantalon à pli.",
       "Tailleur pantalon au style contemporain, parfait pour le bureau. Coupe ajustée et tissu infroissable.",
@@ -146,6 +254,18 @@
   {
     "category": "Chaussures",
     "subcategory": "Baskets",
+    "titles": [
+      "Baskets en cuir souple épurées",
+      "Sneakers urbaines en mesh respirant",
+      "Baskets classiques en toile vulcanisée",
+      "Sneakers de running style mode",
+      "Baskets plateforme en cuir texturé",
+      "Sneakers minimalistes en daim premium",
+      "Baskets rétro style années 80",
+      "Sneakers montantes en cuir vegan",
+      "Baskets chunky au design audacieux",
+      "Sneakers slip-on en toile élastique"
+    ],
     "descriptions": [
       "Baskets en cuir souple au design épuré, parfaites pour un look casual chic. Semelle confortable et amorti optimal.",
       "Sneakers urbaines au style moderne, alliant confort et tendance. Tige en mesh respirant et semelle légère.",
@@ -162,6 +282,18 @@
   {
     "category": "Chaussures",
     "subcategory": "Bottes",
+    "titles": [
+      "Bottes en cuir véritable intemporelles",
+      "Bottines Chelsea en cuir lisse",
+      "Bottes hautes en daim souple",
+      "Bottines à lacets en cuir grainé",
+      "Bottes cavalières en cuir raffinées",
+      "Bottines à talon en cuir vernis",
+      "Bottes de pluie design moderne",
+      "Bottines western en cuir suédé",
+      "Bottes motardes en cuir robuste",
+      "Bottines compensées en cuir nubuck"
+    ],
     "descriptions": [
       "Bottes en cuir véritable au style intemporel, parfaites pour l'automne-hiver. Semelle crantée et zip latéral.",
       "Bottines Chelsea en cuir lisse, élégantes et faciles à enfiler. Élastiques latéraux et bout arrondi.",
@@ -178,6 +310,18 @@
   {
     "category": "Chaussures",
     "subcategory": "Sandales",
+    "titles": [
+      "Sandales en cuir tressé artisanales",
+      "Sandales plates en cuir naturel",
+      "Sandales compensées en raphia bohème",
+      "Sandales à talons en cuir métallisé",
+      "Sandales de marche en cuir et liège",
+      "Sandales gladiateur en cuir souple",
+      "Mules en cuir tressé bout carré",
+      "Sandales plateforme en toile et corde",
+      "Sandales minimalistes entre-doigt",
+      "Sandales à brides multiples colorées"
+    ],
     "descriptions": [
       "Sandales en cuir tressé, artisanales et estivales. Semelle anatomique et bride cheville réglable.",
       "Sandales plates en cuir naturel, confortables pour les longues journées d'été. Brides croisées et semelle souple.",
@@ -194,6 +338,18 @@
   {
     "category": "Accessoires",
     "subcategory": "Sacs à main",
+    "titles": [
+      "Sac à main en cuir grainé structuré",
+      "Pochette de soirée en satin raffinée",
+      "Cabas en cuir souple spacieux",
+      "Sac bandoulière en cuir texturé",
+      "Sac seau en cuir suédé tendance",
+      "Besace en cuir vintage bohème",
+      "Sac matelassé en cuir d'agneau",
+      "Mini sac en cuir lisse compact",
+      "Sac cabas réversible bicolore",
+      "Sac à dos urbain en cuir souple"
+    ],
     "descriptions": [
       "Sac à main en cuir grainé au design structuré, élégant pour le quotidien. Compartiments multiples et bandoulière amovible.",
       "Pochette de soirée en satin aux reflets délicats, compacte et raffinée. Chaîne dorée et fermoir bijou.",
@@ -210,6 +366,16 @@
   {
     "category": "Accessoires",
     "subcategory": "Lunettes de soleil",
+    "titles": [
+      "Lunettes aviateur verres polarisés",
+      "Lunettes cat-eye rétro glamour",
+      "Lunettes rondes en acétate vintage",
+      "Lunettes oversize au design bold",
+      "Lunettes sport monture légère",
+      "Lunettes carrées en acétate écaille",
+      "Lunettes wayfarer intemporelles",
+      "Lunettes géométriques avant-gardistes"
+    ],
     "descriptions": [
       "Lunettes de soleil aviateur aux verres polarisés, protectrices et intemporelles. Monture métal légère et branches fines.",
       "Lunettes de soleil cat-eye au style rétro glamour, ajoutant du caractère à votre look. Verres dégradés.",
@@ -224,6 +390,16 @@
   {
     "category": "Accessoires",
     "subcategory": "Montres",
+    "titles": [
+      "Montre classique cadran rond cuir",
+      "Montre minimaliste bracelet mesh acier",
+      "Montre chronographe sportive acier",
+      "Montre vintage cadran nacré dorée",
+      "Montre connectée au design sobre",
+      "Montre automatique fond transparent",
+      "Montre de plongée étanche robuste",
+      "Montre bracelet fin acier rosé"
+    ],
     "descriptions": [
       "Montre classique à cadran rond, élégante et intemporelle. Bracelet en cuir et mouvement quartz précis.",
       "Montre minimaliste au design épuré, parfaite pour un style moderne et raffiné. Bracelet mesh en acier.",
@@ -238,6 +414,16 @@
   {
     "category": "Accessoires",
     "subcategory": "Ceintures",
+    "titles": [
+      "Ceinture en cuir pleine fleur classique",
+      "Ceinture tressée en cuir élastique",
+      "Ceinture fine en cuir verni élégante",
+      "Ceinture large en cuir texturé",
+      "Ceinture réversible cuir deux tons",
+      "Ceinture western en cuir ornée",
+      "Ceinture en toile et cuir décontractée",
+      "Ceinture chaîne en mailles dorées"
+    ],
     "descriptions": [
       "Ceinture en cuir pleine fleur, classique et durable. Boucle métallique ardillon et finitions soignées.",
       "Ceinture tressée en cuir élastique, confortable et polyvalente. S'adapte à toutes les tailles sans trous.",
@@ -252,6 +438,16 @@
   {
     "category": "Lingerie & Sous-vêtements",
     "subcategory": "Lingerie",
+    "titles": [
+      "Soutien-gorge en dentelle délicate",
+      "Ensemble lingerie en microfibre douce",
+      "Brassière en coton bio naturelle",
+      "Soutien-gorge push-up en satin",
+      "Culotte taille haute en dentelle florale",
+      "Boxer en coton stretch premium",
+      "Nuisette en satin et dentelle",
+      "Slip en microfibre sans coutures"
+    ],
     "descriptions": [
       "Soutien-gorge en dentelle délicate, alliant féminité et maintien confortable. Armatures gainées et bretelles ajustables.",
       "Ensemble lingerie en microfibre douce, invisible sous les vêtements. Confort seconde peau et coupe ajustée.",
@@ -266,6 +462,16 @@
   {
     "category": "Sportswear",
     "subcategory": "Vêtements de sport",
+    "titles": [
+      "Legging de sport compression taille haute",
+      "T-shirt technique mesh respirant",
+      "Brassière de sport maintien fort",
+      "Short de running ultra-léger",
+      "Sweat à capuche sportif polaire",
+      "Pantalon de jogging molletonné confort",
+      "Veste de sport zippée coupe-vent",
+      "Débardeur de fitness stretch séchage rapide"
+    ],
     "descriptions": [
       "Legging de sport en tissu compression, offrant maintien et liberté de mouvement. Taille haute et poche latérale.",
       "T-shirt technique en mesh respirant, évacuant la transpiration efficacement. Coupe ajustée et coutures flatlock.",
