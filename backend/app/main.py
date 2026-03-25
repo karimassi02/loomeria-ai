@@ -285,3 +285,55 @@ if __name__ == "__main__":
         port=settings.api_port,
         reload=settings.debug
     )
+
+
+from app.schemas import (
+    PredictResponse,
+    PredictionDetail as FrontendPredictionDetail,
+    GenerateTitleRequest,
+    GenerateTitleResponse,
+)
+
+
+@app.post(
+    "/predict",
+    response_model=PredictResponse,
+    tags=["Classification"],
+    summary="Alias /classify compatible frontend",
+)
+async def predict_clothing(
+    file: UploadFile = File(..., description="Image du vetement"),
+):
+    """Endpoint compatible avec le frontend - delègue à /classify et adapte le format."""
+    result = await classify_clothing(file)
+    return PredictResponse(
+        class_name=result.categorie,
+        class_id=result.class_id,
+        confidence=result.confidence,
+        all_probabilities={},
+        top_predictions=[
+            FrontendPredictionDetail(class_name=p.type, confidence=p.confidence)
+            for p in result.top_predictions
+        ],
+    )
+
+
+@app.post(
+    "/generate-title",
+    response_model=GenerateTitleResponse,
+    tags=["Génération"],
+    summary="Génère un titre de produit",
+)
+async def generate_title(request: GenerateTitleRequest):
+    """Génère un titre pour un produit mode à partir de la catégorie."""
+    if model_manager is None or model_manager.model is None:
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail="Modèle non chargé",
+        )
+    title = model_manager._generate_title(request.category)
+    return GenerateTitleResponse(
+        title=title,
+        category=request.category,
+        subcategory=request.subcategory,
+    )

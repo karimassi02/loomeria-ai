@@ -46,3 +46,25 @@ class HealthResponse(BaseModel):
     model_loaded: bool = Field(..., description="Modèle chargé ou non")
     description_model_loaded: bool = Field(False, description="Modèle de description chargé ou non")
     device: str = Field(..., description="Device utilisé (cpu/cuda)")
+
+
+# Schemas compat frontend
+class PredictionDetail(BaseModel):
+    class_name: str = Field(..., description="Nom de la classe")
+    confidence: float = Field(..., ge=0.0, le=1.0)
+
+class PredictResponse(BaseModel):
+    class_name: str
+    class_id: int
+    confidence: float
+    all_probabilities: dict = {}
+    top_predictions: List[PredictionDetail] = []
+
+class GenerateTitleRequest(BaseModel):
+    category: str
+    subcategory: str
+
+class GenerateTitleResponse(BaseModel):
+    title: str
+    category: str
+    subcategory: str

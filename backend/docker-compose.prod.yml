@@ -1,0 +1,25 @@
+services:
+  api:
+    build: .
+    image: loomeria-ai:latest
+    container_name: loomeria-ai
+    ports:
+      - "8001:8000"
+    environment:
+      - API_HOST=0.0.0.0
+      - API_PORT=8000
+      - MODEL_PATH=models/best_classifier.pth
+      - LABEL_ENCODER_PATH=models/label_encoder.pkl
+      - DESCRIPTION_MODEL_PATH=models/description_generator
+      - DEVICE=cpu
+      - DEBUG=false
+    volumes:
+      - ./models:/app/models
+    restart: unless-stopped
+    networks:
+      loomeria-net:
+        ipv4_address: 172.25.0.81
+
+networks:
+  loomeria-net:
+    external: true
